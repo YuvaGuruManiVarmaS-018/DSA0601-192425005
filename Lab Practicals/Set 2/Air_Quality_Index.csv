@@ -1,0 +1,7 @@
+City,Station,Month,PM2_5,PM10,NO2,AQI_Category
+Delhi,Anand Vihar,Nov,245,410,68,Severe
+Delhi,RK Puram,Jul,42,95,30,Satisfactory
+Mumbai,Bandra,Dec,98,180,45,Poor
+Mumbai,Colaba,Aug,28,60,22,Good
+Kolkata,Ballygunge,Jan,160,260,55,Very Poor
+Kolkata,Jadavpur,Jun,35,80,25,Satisfactory
